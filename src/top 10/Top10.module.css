@@ -1,0 +1,21 @@
+.top10{
+    background: white;
+    border: 1px solid black;
+}
+.list{
+
+    list-style: none;   
+}
+
+h2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+li{
+       display: flex;
+    align-items: center;
+    justify-content: center;
+}
+

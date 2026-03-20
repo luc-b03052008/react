@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+.AboutMe {
+    display: flex;
+    background: linear-gradient(135deg, #f5f5f5 0%, #e8e8e8 100%);
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.aboutMe__title{
+    display: flex;
+    float: right;
+    margin-left: 30rem;
+    margin-right: 2rem;
+  justify-content: center;
+  align-items: center;
+}
+  
+
+p{
+    margin-left: 30rem;
+}
+
